@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/Rouhou/k8s-gitops.git
+    repoURL: https://github.com/<votre-compte>/k8s-gitops.git
     targetRevision: main
-    path: charts 
+    path: charts/monapp
     helm:
       valueFiles:
         - values-dev.yaml
